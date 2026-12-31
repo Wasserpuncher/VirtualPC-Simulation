@@ -44,7 +44,7 @@ class VirtualPC:
             print(item)
 
     def change_folder(self, new_folder):
-        if os.path.exists(new_folder):
+        if os.path.isdir(new_folder):
             self.current_folder = new_folder
             print(f"Current folder changed to {new_folder}")
         else:
